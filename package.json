@@ -1,0 +1,15 @@
+{
+  "name": "building_your_first_node.js_application_checkpoint",
+  "version": "1.0.0",
+  "description": "Node.js checkpoint: built-in, local, and third-party modules",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": ["nodejs", "fs", "nodemailer"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^6.9.13"
+  }
+}
